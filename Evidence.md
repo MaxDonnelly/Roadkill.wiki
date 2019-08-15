@@ -3,6 +3,8 @@
 
 [Draft of GUI (Graphical User Interface)](https://docs.google.com/drawings/d/1-OgBeoUHigb_dhQKVkB5ZHlZ7LqSkAzTN46gywOENI0/edit?usp=sharing)
 
+[Pseudo Code](https://docs.google.com/document/d/1a0IgJ9TfRi2wmzrVHHr3fHIo2otiagyzQqUU87Xyz-0/edit?usp=sharing)
+
 [Roadkill Map](https://docs.google.com/drawings/d/1hHFl1ij-cCRp_Zom6RGPk9HCG-zu3_Yb4zjuySnazFw/edit?usp=sharing)
 The Map is created by myself using Google Drawings and is therefore copyright free. The plan for the map was to make a simple but (good-looking) map. The map has 6 roads and 2 train tracks. 
 
