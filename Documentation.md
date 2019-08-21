@@ -1,5 +1,5 @@
 ![](https://images.cooltext.com/5315604.png)
-# Evidence
+# Documentation
 
 [Draft of GUI (Graphical User Interface)](https://docs.google.com/drawings/d/1-OgBeoUHigb_dhQKVkB5ZHlZ7LqSkAzTN46gywOENI0/edit?usp=sharing)
 
@@ -22,3 +22,12 @@ The Character is made to look like a businessman. The character is created by my
 [(White Car)](https://drive.google.com/file/d/1zrCIN1IIF4TJDRJNSlPnUVaXnBGK03Ga/view?usp=sharing)
 All cars are copyright free from Google Images and have the filter "Labelled for noncommercial reuse"
 
+### Notes
+* All images in the game are copyright-free, which was searched for in Google as being labelled for reuse.
+* The game was designed and created for an NCEA Level 1, Year 11 internal assessment.
+* All the code is commented, showing what each line does in my game.
+
+### Privacy
+The game does not store any of the players details include their name, level reached etc. The game is very safe for all players and automatically deletes the players information after the game has ended.
+
+### 
