@@ -30,4 +30,8 @@ All cars are copyright free from Google Images and have the filter "Labelled for
 ### Privacy
 The game does not store any of the players details include their name, level reached etc. The game is very safe for all players and automatically deletes the players information after the game has ended.
 
-### 
+### Game Layout
+The games layout is simple. The game is loaded with the game's instructions and the game appears on screen. The player is then to enter his/her name. Then the game will begin when the players hit START. The game will begin on Level 1 and once the player has finished that level, the character (in-game) will be teleported and the level will increase. 
+
+This is the progress of how the game works:
+
