@@ -36,3 +36,5 @@ The games layout is simple. The game is loaded with the game's instructions and 
 This is the progress of how the game works:
 
 ![](https://github.com/MaxDonnelly/Roadkill/blob/master/Photo/1.PNG?raw=true)
+![](https://github.com/MaxDonnelly/Roadkill/blob/master/Photo/3.PNG?raw=true)
+![](https://github.com/MaxDonnelly/Roadkill/blob/master/Photo/4.PNG?raw=true)
