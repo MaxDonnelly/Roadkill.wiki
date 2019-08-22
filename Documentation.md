@@ -30,6 +30,9 @@ All cars are copyright free from Google Images and have the filter "Labelled for
 ### Privacy
 The game does not store any of the players details include their name, level reached etc. The game is very safe for all players and automatically deletes the players information after the game has ended.
 
+### Legal/ Intellectual Property 
+All images in the game are royalty-free. I used the tools function in Google Images then selected the labelled for reuse in the usage rights section. All code has been handwritten by me or has been copied and pasted from my own work. All text has been written by me and the ideas/ concepts for the game have been drawn from other games as inspiration, then adapted and improved to suit my game. I have also refereed to the c# programming tutorial for the basis of the game
+
 ### Game Layout
 The games layout is simple. The game is loaded with the game's instructions and the game appears on screen. The player is then to enter his/her name. Then the game will begin when the players hit START. The game will begin on Level 1 and once the player has finished that level, the character (in-game) will be teleported and the level will increase. 
 
